@@ -1,8 +1,11 @@
-import numpy as np
 def matrix_dot_vector(a: list[list[int|float]], b: list[int|float]) -> list[int|float]:
     # Return a list where each element is the dot product of a row of 'a' with 'b'.
     # If the number of columns in 'a' does not match the length of 'b', return -1.
-    try:
-        return np.dot(a, b) 
-    except ValueError:
+    ans = []
+    if not a or len(a) != len(b):
         return -1
+    else:
+        for row in a:
+            dot = sum([x * y for x,y in zip(row,b)])
+            ans.append(dot)
+    return ans
