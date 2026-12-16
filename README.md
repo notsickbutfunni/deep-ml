@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**17** solved · 15 problems · 0 labs · 0 math · 2 intuition
+**18** solved · 15 problems · 0 labs · 0 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -32,6 +32,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Average growth](https://www.deep-ml.com/intuition/average-growth) | easy | 2026-12-16 | [solution](intuition/average-growth-average-growth) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-15 | [solution](intuition/grade-calculator-grade-calculator) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-14 | [solution](intuition/the-billionaire-the-billionaire) |
 
